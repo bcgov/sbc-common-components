@@ -47,6 +47,7 @@ class QueueMessageTypes(Enum):
     ONLINE_BANKING_OVER_PAYMENT = 'bc.registry.payment.OverPaid'
     ONLINE_BANKING_PAYMENT = 'bc.registry.payment.Payment'
     ONLINE_BANKING_UNDER_PAYMENT = 'bc.registry.payment.UnderPaid'
+    ONLINE_BANKING_REMOVED = 'bc.registry.payment.onlineBankingRemoved'
     OTP_AUTHENTICATOR_RESET_NOTIFICATION = 'bc.registry.auth.otpAuthenticatorResetNotification'
     PAD_ACCOUNT_CREATE = 'bc.registry.payment.padAccountCreate'
     PAD_INVOICE_CREATED = 'bc.registry.payment.pad.invoiceCreated'
